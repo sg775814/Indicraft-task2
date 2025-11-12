@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Listing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .search-bar {
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .search-bar input {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    /* Sidebar */
+    .filters {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .filters h3 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    .filter-group {
+      margin-bottom: 20px;
+    }
+
+    .filter-group label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+
+    /* Products Grid */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-card h4 {
+      margin: 10px 0 5px;
+      font-size: 16px;
+    }
+
+    .price {
+      color: #e67e22;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 style="font-family: 'Times New Roman', Times, serif;">KASHI SHOPPING</h1>
+    <div class="search-bar">
+      <input type="text" placeholder="Search for products...">
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar Filters -->
+    <aside class="filters">
+      <h2>Filters</h2>
+
+      <div class="filter-group">
+        <h3>Category</h3>
+        <label><input type="checkbox"> Electronics</label>
+        <label><input type="checkbox"> Fashion</label>
+        <label><input type="checkbox"> Home Decor</label>
+        <label><input type="checkbox"> Books</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Price Range</h3>
+        <label><input type="checkbox"> Under ₹800</label>
+        <label><input type="checkbox"> ₹800 - ₹1500</label>
+        <label><input type="checkbox"> ₹1500 - ₹2500</label>
+        <label><input type="checkbox"> Above ₹2500</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Rating</h3>
+        <label><input type="checkbox"> ★★★★★</label>
+        <label><input type="checkbox"> ★★★★☆ & Up</label>
+        <label><input type="checkbox"> ★★★☆☆ & Up</label>
+      </div>
+    </aside>
+
+    <!-- Products -->
+    <section class="products">
+      <div class="product-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.qRzy8LVezpf3OAyU5-hv7AHaHa?pid=Api&P=0&h=180" alt="Product">
+        <h4 style="background-color: aqua;">Wireless Headphones</h4>
+        <p style="background-color: aqua;" class="price">₹1500</p>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.8Js70CPlVBwuwX8HTrJBfAHaG6?pid=Api&P=0&h=180" alt="Product">
+        <h4 style="background-color: cornsilk;">Smart Watch</h4>
+        <p style="background-color: cornsilk;" class="price">₹2000</p>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.nMoIF44HO008AWJXsT3j8QHaHa?pid=Api&P=0&h=180" alt="Product">
+        <h4 style="background-color: blanchedalmond;">Leather Jacket</h4>
+        <p style="background-color: blanchedalmond;" class="price">₹2500</p>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.r7_02ucIVTcUiy54yEDiXQHaHa?pid=Api&P=0&h=180" alt="Product">
+        <h4 style="background-color: aquamarine;">Electric Lamp</h4>
+        <p style="background-color: aquamarine;" class="price">₹3500</p>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.ifmJAoMUZUDDkPL5h44LJAHaHa?pid=Api&P=0&h=180" alt="Product">
+        <h4 style="background-color: beige;">Novel Book Set</h4>
+        <p style="background-color: beige;" class="price">₹800</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
